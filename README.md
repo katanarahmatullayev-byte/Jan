@@ -5,3 +5,6 @@
 5.Shadow maps
 
 b672c9fa058fb0ddf3e9938e48af03446bf1f42565823dc30f13821634cc5c0a
+
+
+https://toshkent-gta-1dkr0j-preview.freebuff.site/
